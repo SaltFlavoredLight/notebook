@@ -284,24 +284,6 @@
   <!-- Custom Non-Blocking Toast / Modal Container -->
   <div id="toast" class="hidden fixed bottom-6 right-6 z-50 px-4 py-2.5 rounded-lg bg-[#2383e2] text-white text-sm font-medium shadow-lg popover-enter"></div>
 
-  <!-- Import map ensures a single shared instance of every ProseMirror package -->
-  <script type="importmap">
-    {
-      "imports": {
-        "prosemirror-model": "https://esm.sh/prosemirror-model@1.22.3?bundle",
-        "prosemirror-state": "https://esm.sh/prosemirror-state@1.4.3?deps=prosemirror-model@1.22.3",
-        "prosemirror-view": "https://esm.sh/prosemirror-view@1.34.3?deps=prosemirror-model@1.22.3,prosemirror-state@1.4.3",
-        "prosemirror-transform": "https://esm.sh/prosemirror-transform@1.9.3?deps=prosemirror-model@1.22.3",
-        "prosemirror-schema-basic": "https://esm.sh/prosemirror-schema-basic@1.2.3?deps=prosemirror-model@1.22.3",
-        "prosemirror-schema-list": "https://esm.sh/prosemirror-schema-list@1.4.1?deps=prosemirror-model@1.22.3,prosemirror-state@1.4.3,prosemirror-transform@1.9.3",
-        "prosemirror-history": "https://esm.sh/prosemirror-history@1.4.1?deps=prosemirror-state@1.4.3,prosemirror-transform@1.9.3",
-        "prosemirror-keymap": "https://esm.sh/prosemirror-keymap@1.2.2?deps=prosemirror-state@1.4.3",
-        "prosemirror-commands": "https://esm.sh/prosemirror-commands@1.6.0?deps=prosemirror-state@1.4.3,prosemirror-model@1.22.3",
-        "prosemirror-inputrules": "https://esm.sh/prosemirror-inputrules@1.4.0?deps=prosemirror-state@1.4.3,prosemirror-transform@1.9.3"
-      }
-    }
-  </script>
-
   <!-- ProseMirror via ES Modules -->
   <script type="module">
     import { Schema, Fragment } from "prosemirror-model";
